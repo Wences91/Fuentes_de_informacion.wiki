@@ -5,6 +5,7 @@
 [Simple Query](https://apps.crossref.org/SimpleTextQuery)
 
 ## Unpaywall
+[REST API](https://unpaywall.org/products/api)
 [Simple Query](https://unpaywall.org/products/simple-query-tool)
 
 # APIs complementarias
