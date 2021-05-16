@@ -1,2 +1,2 @@
-- [[Inicio]]
+- [[Home]]
   - [[APIs]]
