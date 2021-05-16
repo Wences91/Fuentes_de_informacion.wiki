@@ -1,10 +1,9 @@
 # Introducción
-
-# APIs bibliométricas
 Una API (Application Programming Interfaces) es un conjunto de protocolos, subrutinas y herramientas que posibilitan el intercambio de datos. Facilita la comunicación con un producto o servicio, en nuestro caso bases de datos de carácter o interés bibliométrico. Gracias a ello el proceso de recuperación se vuelve más flexible y agiliza, pues se puede solicitar los metadatos que realmente necesitamos y automatizar el proceso.
 
 Existen diferentes tipos de arquitecturas, siendo una de las más populares la API REST(representationalstatetransfer). Esta se basa en el protcolo HTTP.
 
+# APIs bibliométricas
 ## Crossref
 [Simple Query](https://apps.crossref.org/SimpleTextQuery)
 
