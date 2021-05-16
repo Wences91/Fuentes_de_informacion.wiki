@@ -1,1 +1,1 @@
-Welcome to the Fuentes_de_informacion wiki!
+¡Welcome! Esta wiki es un espacio en constante desarrollo para las fuentes de información del campo de la bibliometría. Desde las bases de datos bibliográficas de temática general a las APIs o los _dataset altmetrics_. El objetivo es ofrecer un punto de acceso a todas estas herramientas.
