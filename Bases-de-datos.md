@@ -1,11 +1,11 @@
 # Bases de datos bibliográficas
-* 1science
-* BASE
-* CiteSeerX
-* COCI
-* Dimensions
-* Lens
-* NAVER Academic
+* [1findr](https://1findr.1science.com/)
+* [BASE](https://www.base-search.net/)
+* [CiteSeerX](https://citeseerx.ist.psu.edu/)
+* [COCI](https://opencitations.net/querying)
+* [Dimensions](https://app.dimensions.ai/)
+* [Lens](https://app.dimensions.ai/)
+* [NAVER Academic](https://academic.naver.com/)
 * Scilit
 * Scinapse
 * scite
