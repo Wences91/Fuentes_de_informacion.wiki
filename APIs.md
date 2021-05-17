@@ -1,23 +1,23 @@
 # Introducción
 Una API (Application Programming Interfaces) es un conjunto de protocolos, subrutinas y herramientas que posibilitan el intercambio de datos. Facilita la comunicación con un producto o servicio, en nuestro caso bases de datos de carácter o interés bibliométrico. Gracias a ello el proceso de recuperación se vuelve más flexible y agiliza, pues se puede solicitar los metadatos que realmente necesitamos y automatizar el proceso.
 
-Existen diferentes tipos de arquitecturas, siendo una de las más populares la API REST(representationalstatetransfer). Esta se basa en el protcolo HTTP. De igual manera, algunas de ellas ofrecen una pequeña interfaz con la que realizar dicha petición de manera muy sencilla, comúnmente conocida como _simple query_.
+Existen diferentes tipos de arquitecturas, siendo una de las más populares la API REST(representationalstatetransfer). Esta se basa en el protcolo HTTP. De igual manera, algunas de ellas ofrecen una pequeña interfaz con la que realizar dicha petición de manera muy sencilla, comúnmente conocida como _simple query_. De igual manera, a veces ofrecen una API Sandbox, un pequeño entorno de prueba para comprobar el funcionamiento de la API.
 
 # APIs bibliométricas
 
 | API | Acceso |
 | ------------- | ------------- |
-| arXiv  | [API](https://arxiv.org/help/api/basics)  |
-| Altmetric.com  | [API](http://api.altmetric.com/)  |
-| Cobaltmetrics  | [API](https://cobaltmetrics.com/docs/api)  |
-| Crossref  | [API](https://github.com/CrossRef/rest-api-doc), [Simple Query](https://apps.crossref.org/SimpleTextQuery)  |
-| Crossref Event Data  | [API](https://www.eventdata.crossref.org/guide/service/quickstart/)  |
-| DOAJ  | [API](https://doaj.org/api/v2/docs)  |
-| Lens  | [API](https://www.lens.org/lens/user/subscriptions#scholar)  |
-| ORCID  | [API](https://info.orcid.org/documentation/api-tutorials/api-tutorial-searching-the-orcid-registry/)  |
-| PlumX  | [API](https://dev.elsevier.com/documentation/PlumXMetricsAPI.wadl)  |
-| Scopus  | [API](https://dev.elsevier.com/)  |
-| Unpaywall  | [API](https://unpaywall.org/products/api), [Simple Query](https://unpaywall.org/products/simple-query-tool)   |
+| arXiv  | [DOC](https://arxiv.org/help/api/user-manual)  |
+| Altmetric.com  | [DOC](http://api.altmetric.com/)  |
+| Cobaltmetrics  | [DOC](https://cobaltmetrics.com/docs/api)  |
+| Crossref  | [DOC](https://github.com/CrossRef/rest-api-doc), [Simple Query](https://apps.crossref.org/SimpleTextQuery)  |
+| Crossref Event Data  | [DOC](https://www.eventdata.crossref.org/guide/service/quickstart/)  |
+| DOAJ  | [DOC](https://doaj.org/api/v2/docs)  |
+| Lens  | [DOC](https://docs.api.lens.org/)  |
+| ORCID  | [DOC](https://info.orcid.org/documentation/api-tutorials/api-tutorial-searching-the-orcid-registry/), [Sandbox](https://api.sandbox.orcid.org/v2.0/)  |
+| PlumX  | [DOC](https://dev.elsevier.com/documentation/PlumXMetricsAPI.wadl)  |
+| Scopus  | [DOC](https://dev.elsevier.com/)  |
+| Unpaywall  | [DOC](https://unpaywall.org/products/api), [Simple Query](https://unpaywall.org/products/simple-query-tool)   |
 
 
 # APIs complementarias
