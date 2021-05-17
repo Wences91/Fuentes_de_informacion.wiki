@@ -3,6 +3,7 @@
 * [BASE](https://www.base-search.net/)
 * [CiteSeerX](https://citeseerx.ist.psu.edu/)
 * [COCI](https://opencitations.net/querying)
+* [CORE](https://core.ac.uk/)
 * [Dimensions](https://app.dimensions.ai/)
 * [Lens](https://app.dimensions.ai/)
 * [NAVER Academic](https://academic.naver.com/)
