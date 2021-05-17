@@ -13,6 +13,7 @@ Existen diferentes tipos de arquitecturas, siendo una de las más populares la A
 | Crossref  | [API](https://github.com/CrossRef/rest-api-doc), [Simple Query](https://apps.crossref.org/SimpleTextQuery)  |
 | Crossref Event Data  | [API](https://www.eventdata.crossref.org/guide/service/quickstart/)  |
 | DOAJ  | [API](https://doaj.org/api/v2/docs)  |
+| Lens  | [API](https://www.lens.org/lens/user/subscriptions#scholar)  |
 | ORCID  | [API](https://info.orcid.org/documentation/api-tutorials/api-tutorial-searching-the-orcid-registry/)  |
 | PlumX  | [API](https://dev.elsevier.com/documentation/PlumXMetricsAPI.wadl)  |
 | Scopus  | [API](https://dev.elsevier.com/)  |
