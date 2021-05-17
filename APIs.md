@@ -30,10 +30,6 @@ Existen diferentes tipos de arquitecturas, siendo una de las más populares la A
 # APIs complementarias
 * Gender API - [DOC](https://gender-api.com/en/api-docs/v2)
 
-# Software
-Existen algunas herramientas que ofrecen opciones para acceder a datos de estas APIs:
-* [VOSviewer](https://www.vosviewer.com/)
-
 # Paquetes
 ## R
 * Altmetric.com - [rAltmetric](https://cran.r-project.org/web/packages/rAltmetric/)
@@ -43,6 +39,10 @@ Existen algunas herramientas que ofrecen opciones para acceder a datos de estas 
 * Scopus -  [rscopus](https://cran.r-project.org/web/packages/rscopus/)
 * Unpaywall - [roadoi](https://cran.r-project.org/web/packages/roadoi/)
 * Web of Science - [wosr](https://cran.r-project.org/web/packages/wosr/)
+
+# Software
+Existen algunas herramientas que ofrecen opciones para acceder a datos de estas APIs:
+* [VOSviewer](https://www.vosviewer.com/)
 
 # Más información
 - [¿Qué es una API? Qué son las API y para qué sirven](https://www.redhat.com/es/topics/api/what-are-application-programming-interfaces)
