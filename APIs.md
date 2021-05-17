@@ -28,7 +28,7 @@ Existen diferentes tipos de arquitecturas, siendo una de las más populares la A
 
 
 # APIs complementarias
-* Gender API
+* Gender API - [DOC](https://gender-api.com/en/api-docs/v2)
 
 # Software
 Existen algunas herramientas que ofrecen opciones para acceder a datos de estas APIs:
