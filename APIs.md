@@ -1,15 +1,16 @@
 # Introducción
 Una API (Application Programming Interfaces) es un conjunto de protocolos, subrutinas y herramientas que posibilitan el intercambio de datos. Facilita la comunicación con un producto o servicio, en nuestro caso bases de datos de carácter o interés bibliométrico. Gracias a ello el proceso de recuperación se vuelve más flexible y agiliza, pues se puede solicitar los metadatos que realmente necesitamos y automatizar el proceso.
 
-Existen diferentes tipos de arquitecturas, siendo una de las más populares la API REST(representationalstatetransfer). Esta se basa en el protcolo HTTP.
+Existen diferentes tipos de arquitecturas, siendo una de las más populares la API REST(representationalstatetransfer). Esta se basa en el protcolo HTTP. De igual manera, algunas de ellas ofrecen una pequeña interfaz con la que realizar dicha petición de manera muy sencilla, comúnmente conocida como _simple query_.
 
 # APIs bibliométricas
-## Crossref
-[Simple Query](https://apps.crossref.org/SimpleTextQuery)
 
-## Unpaywall
-- [REST API](https://unpaywall.org/products/api)
-- [Simple Query](https://unpaywall.org/products/simple-query-tool)
+| API | Acceso |
+| ------------- | ------------- |
+| arXiv  | [API](https://arxiv.org/help/api/basics)  |
+| Crossref  | [Simple Query](https://apps.crossref.org/SimpleTextQuery)  |
+| Unpaywall  | [API](https://unpaywall.org/products/api), [Simple Query](https://unpaywall.org/products/simple-query-tool)   |
+
 
 # APIs complementarias
 ## Gender API
