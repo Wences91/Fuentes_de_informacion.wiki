@@ -7,6 +7,7 @@
 * [Dimensions](https://app.dimensions.ai/)
 * [Lens](https://app.dimensions.ai/)
 * [NAVER Academic](https://academic.naver.com/)
+* [PubMed](https://pubmed.ncbi.nlm.nih.gov/)
 * Scilit
 * Scinapse
 * scite
