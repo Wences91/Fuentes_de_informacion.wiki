@@ -10,4 +10,9 @@
 * Semantic Scholar
 * Microsoft Academic
 
-# Bases de datos _altmetrics_
+# Agregadores de datos _altmetrics_
+* Altmetric
+* Cobaltmetrics
+* CrossRef Event Data
+* Lagotto
+* PlumX
