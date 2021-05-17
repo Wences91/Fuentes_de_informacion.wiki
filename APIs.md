@@ -14,6 +14,7 @@ Existen diferentes tipos de arquitecturas, siendo una de las más populares la A
 | CORE  | [DOC](https://core.ac.uk/documentation/api), [Swagger](https://core.ac.uk/searchAssets/docs/)  |
 | Crossref  | [DOC](https://github.com/CrossRef/rest-api-doc), [Simple Query](https://apps.crossref.org/SimpleTextQuery)  |
 | Crossref Event Data  | [DOC](https://www.eventdata.crossref.org/guide/service/quickstart/)  |
+| Dimensions  | [DOC](https://docs.dimensions.ai/dsl/)  |
 | DOAJ  | [DOC](https://doaj.org/api/v2/docs)  |
 | E-utilities  | [DOC](https://www.ncbi.nlm.nih.gov/books/NBK25501/)  |
 | Lens  | [DOC](https://docs.api.lens.org/)  |
@@ -21,6 +22,8 @@ Existen diferentes tipos de arquitecturas, siendo una de las más populares la A
 | PlumX  | [DOC](https://dev.elsevier.com/documentation/PlumXMetricsAPI.wadl)  |
 | Scopus  | [DOC](https://dev.elsevier.com/api_docs.html), [Swagger](https://dev.elsevier.com/interactive.html)  |
 | Unpaywall  | [DOC](https://unpaywall.org/products/api), [Simple Query](https://unpaywall.org/products/simple-query-tool)   |
+| Web of Science API Expanded  | [DOC](https://developer.clarivate.com/apis/wos), [Swagger](https://api.clarivate.com/swagger-ui/?url=https%3A%2F%2Fdeveloper.clarivate.com%2Fapis%2Fwos%2Fswagger)   |
+| Web of Science API Lite  | [DOC](https://developer.clarivate.com/apis/woslite), [Swagger](https://api.clarivate.com/swagger-ui/?url=https%3A%2F%2Fdeveloper.clarivate.com%2Fapis%2Fwoslite%2Fswagger)   |
 
 
 # APIs complementarias
