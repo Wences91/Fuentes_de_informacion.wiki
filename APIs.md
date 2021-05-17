@@ -9,7 +9,9 @@ Existen diferentes tipos de arquitecturas, siendo una de las más populares la A
 | ------------- | ------------- |
 | arXiv  | [API](https://arxiv.org/help/api/basics)  |
 | Altmetric.com  | [API](http://api.altmetric.com/)  |
+| Cobaltmetrics  | [API](https://cobaltmetrics.com/docs/api)  |
 | Crossref  | [Simple Query](https://apps.crossref.org/SimpleTextQuery)  |
+| Crossref Event Data  | [API](https://www.eventdata.crossref.org/guide/service/quickstart/)  |
 | DOAJ  | [API](https://doaj.org/api/v2/docs)  |
 | ORCID  | [API](https://info.orcid.org/documentation/api-tutorials/api-tutorial-searching-the-orcid-registry/)  |
 | Scopus  | [API](https://dev.elsevier.com/)  |
