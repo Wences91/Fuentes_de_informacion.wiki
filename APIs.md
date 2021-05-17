@@ -8,6 +8,7 @@ Existen diferentes tipos de arquitecturas, siendo una de las más populares la A
 | API | Acceso |
 | ------------- | ------------- |
 | arXiv  | [API](https://arxiv.org/help/api/basics)  |
+| DOAJ  | [API](https://doaj.org/api/v2/docs)  |
 | Crossref  | [Simple Query](https://apps.crossref.org/SimpleTextQuery)  |
 | Unpaywall  | [API](https://unpaywall.org/products/api), [Simple Query](https://unpaywall.org/products/simple-query-tool)   |
 
