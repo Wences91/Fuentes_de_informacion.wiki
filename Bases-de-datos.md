@@ -1,7 +1,9 @@
 # Bases de datos bibliográficas
 * 1science
-* Dimensions
 * BASE
+* CiteSeerX
+* COCI
+* Dimensions
 * Lens
 * NAVER Academic
 * Scilit
