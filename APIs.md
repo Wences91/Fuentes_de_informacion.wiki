@@ -25,7 +25,7 @@ Existen diferentes tipos de arquitecturas, siendo una de las más populares la A
 | Unpaywall  | [DOC](https://unpaywall.org/products/api), [Simple Query](https://unpaywall.org/products/simple-query-tool)   |
 | Web of Science API Expanded  | [DOC](https://developer.clarivate.com/apis/wos), [Swagger](https://api.clarivate.com/swagger-ui/?url=https%3A%2F%2Fdeveloper.clarivate.com%2Fapis%2Fwos%2Fswagger)   |
 | Web of Science API Lite  | [DOC](https://developer.clarivate.com/apis/woslite), [Swagger](https://api.clarivate.com/swagger-ui/?url=https%3A%2F%2Fdeveloper.clarivate.com%2Fapis%2Fwoslite%2Fswagger)   |
-
+| Zenodo  | [DOC](https://developers.zenodo.org/#rest-api)   |
 
 # APIs complementarias
 * Gender API - [DOC](https://gender-api.com/en/api-docs/v2)
