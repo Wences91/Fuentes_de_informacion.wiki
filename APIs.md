@@ -9,10 +9,13 @@ Existen diferentes tipos de arquitecturas, siendo una de las más populares la A
 | ------------- | ------------- |
 | arXiv  | [DOC](https://arxiv.org/help/api/user-manual)  |
 | Altmetric.com  | [DOC](http://api.altmetric.com/)  |
+| Blast  | [DOC](https://ncbi.github.io/blast-cloud/dev/api.html)  |
 | Cobaltmetrics  | [DOC](https://cobaltmetrics.com/docs/api)  |
+| CORE  | [DOC](https://core.ac.uk/documentation/api), [Sandbox](https://core.ac.uk/searchAssets/docs/)  |
 | Crossref  | [DOC](https://github.com/CrossRef/rest-api-doc), [Simple Query](https://apps.crossref.org/SimpleTextQuery)  |
 | Crossref Event Data  | [DOC](https://www.eventdata.crossref.org/guide/service/quickstart/)  |
 | DOAJ  | [DOC](https://doaj.org/api/v2/docs)  |
+| E-utilities  | [DOC](https://www.ncbi.nlm.nih.gov/books/NBK25501/)  |
 | Lens  | [DOC](https://docs.api.lens.org/)  |
 | ORCID  | [DOC](https://info.orcid.org/documentation/api-tutorials/api-tutorial-searching-the-orcid-registry/), [Sandbox](https://api.sandbox.orcid.org/v2.0/)  |
 | PlumX  | [DOC](https://dev.elsevier.com/documentation/PlumXMetricsAPI.wadl)  |
