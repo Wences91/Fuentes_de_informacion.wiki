@@ -18,3 +18,6 @@
 * CrossRef Event Data
 * Lagotto
 * PlumX
+
+# Directorios
+* DOAJ
