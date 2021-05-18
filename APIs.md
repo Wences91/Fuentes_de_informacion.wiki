@@ -18,6 +18,7 @@ Existen diferentes tipos de arquitecturas, siendo una de las más populares la A
 | DOAJ  | [DOC](https://doaj.org/api/v2/docs)  |
 | E-utilities  | [DOC](https://www.ncbi.nlm.nih.gov/books/NBK25501/)  |
 | Figshare  | [DOC](https://docs.figshare.com/)  |
+| InCites  | [DOC](https://developer.clarivate.com/apis/incites), [Swagger](https://api.clarivate.com/swagger-ui/?url=https%3A%2F%2Fdeveloper.clarivate.com%2Fapis%2Fincites%2Fswagger)  |
 | Lens  | [DOC](https://docs.api.lens.org/)  |
 | ORCID  | [DOC](https://info.orcid.org/documentation/api-tutorials/api-tutorial-searching-the-orcid-registry/), [Sandbox](https://api.sandbox.orcid.org/v2.0/)  |
 | PlumX  | [DOC](https://dev.elsevier.com/documentation/PlumXMetricsAPI.wadl)  |
@@ -32,6 +33,9 @@ Existen diferentes tipos de arquitecturas, siendo una de las más populares la A
 # APIs complementarias
 * Internet Archive - [DOC](https://archive.org/services/docs/api/)
 * Gender API - [DOC](https://gender-api.com/en/api-docs/v2)
+* MediaWiki - [DOC](https://www.mediawiki.org/w/api.php)
+* Twitter - [DOC](https://developer.twitter.com/en/docs/twitter-api)
+* Wikipedia - [DOC](https://en.wikipedia.org/w/api.php)
 
 # Paquetes
 ## R
