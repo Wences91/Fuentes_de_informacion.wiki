@@ -9,7 +9,7 @@
 * [NAVER Academic](https://academic.naver.com/)
 * [PubMed](https://pubmed.ncbi.nlm.nih.gov/)
 * [Scilit](https://www.scilit.net/)
-* scite
+* [scite](https://scite.ai/)
 * Semantic Scholar
 * Microsoft Academic
 
