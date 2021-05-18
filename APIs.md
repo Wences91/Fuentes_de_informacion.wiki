@@ -23,6 +23,7 @@ Existen diferentes tipos de arquitecturas, siendo una de las más populares la A
 | ORCID  | [DOC](https://info.orcid.org/documentation/api-tutorials/api-tutorial-searching-the-orcid-registry/), [Sandbox](https://api.sandbox.orcid.org/v2.0/)  |
 | PlumX  | [DOC](https://dev.elsevier.com/documentation/PlumXMetricsAPI.wadl)  |
 | ScienceDirect  | [DOC](https://dev.elsevier.com/api_docs.html), [Swagger](https://dev.elsevier.com/sciencedirect.html)  |
+| Scite  | [DOC](https://scite.ai/apiterms)  |
 | SciVal  | [DOC](https://dev.elsevier.com/api_docs.html), [Swagger](https://dev.elsevier.com/scival.html)  |
 | Scopus  | [DOC](https://dev.elsevier.com/api_docs.html), [Swagger](https://dev.elsevier.com/scopus.html)  |
 | Semantic Scholar  | [DOC](https://api.semanticscholar.org/)  |
