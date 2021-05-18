@@ -28,12 +28,14 @@ Existen diferentes tipos de arquitecturas, siendo una de las más populares la A
 | Zenodo  | [DOC](https://developers.zenodo.org/#rest-api)   |
 
 # APIs complementarias
+* Internet Archive - [DOC](https://archive.org/services/docs/api/)
 * Gender API - [DOC](https://gender-api.com/en/api-docs/v2)
 
 # Paquetes
 ## R
 * Altmetric.com - [rAltmetric](https://cran.r-project.org/web/packages/rAltmetric/)
 * arXiv - [aRxiv](https://cran.r-project.org/web/packages/aRxiv/)
+* CORE - [rcoreoa](https://cran.r-project.org/web/packages/rcoreoa/)
 * Crossref - [rcrossref](https://cran.r-project.org/web/packages/rcrossref/)
 * Dimensions - [dimensionsR](https://cran.r-project.org/web/packages/dimensionsR/)
 * DOAJ - [jaod](https://cran.r-project.org/web/packages/jaod/)
