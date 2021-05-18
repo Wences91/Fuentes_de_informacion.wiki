@@ -17,10 +17,12 @@ Existen diferentes tipos de arquitecturas, siendo una de las más populares la A
 | Dimensions  | [DOC](https://docs.dimensions.ai/dsl/)  |
 | DOAJ  | [DOC](https://doaj.org/api/v2/docs)  |
 | E-utilities  | [DOC](https://www.ncbi.nlm.nih.gov/books/NBK25501/)  |
+| Figshare  | [DOC](https://docs.figshare.com/)  |
 | Lens  | [DOC](https://docs.api.lens.org/)  |
 | ORCID  | [DOC](https://info.orcid.org/documentation/api-tutorials/api-tutorial-searching-the-orcid-registry/), [Sandbox](https://api.sandbox.orcid.org/v2.0/)  |
 | PlumX  | [DOC](https://dev.elsevier.com/documentation/PlumXMetricsAPI.wadl)  |
-| Scopus  | [DOC](https://dev.elsevier.com/api_docs.html), [Swagger](https://dev.elsevier.com/interactive.html)  |
+| SciVal  | [DOC](https://dev.elsevier.com/api_docs.html), [Swagger](https://dev.elsevier.com/scival.html)  |
+| Scopus  | [DOC](https://dev.elsevier.com/api_docs.html), [Swagger](https://dev.elsevier.com/scopus.html)  |
 | Semantic Scholar  | [DOC](https://api.semanticscholar.org/)  |
 | Unpaywall  | [DOC](https://unpaywall.org/products/api), [Simple Query](https://unpaywall.org/products/simple-query-tool)   |
 | Web of Science API Expanded  | [DOC](https://developer.clarivate.com/apis/wos), [Swagger](https://api.clarivate.com/swagger-ui/?url=https%3A%2F%2Fdeveloper.clarivate.com%2Fapis%2Fwos%2Fswagger)   |
@@ -39,6 +41,7 @@ Existen diferentes tipos de arquitecturas, siendo una de las más populares la A
 * Crossref - [rcrossref](https://cran.r-project.org/web/packages/rcrossref/)
 * Dimensions - [dimensionsR](https://cran.r-project.org/web/packages/dimensionsR/)
 * DOAJ - [jaod](https://cran.r-project.org/web/packages/jaod/)
+* Figshare - [rfigshare](https://cran.r-project.org/web/packages/rfigshare/)
 * ORCID - [rorcid](https://cran.r-project.org/web/packages/rorcid/)
 * Scopus -  [rscopus](https://cran.r-project.org/web/packages/rscopus/)
 * Unpaywall - [roadoi](https://cran.r-project.org/web/packages/roadoi/)
