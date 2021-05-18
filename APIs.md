@@ -48,3 +48,4 @@ Existen algunas herramientas que ofrecen opciones para acceder a datos de estas 
 
 # Más información
 - [¿Qué es una API? Qué son las API y para qué sirven](https://www.redhat.com/es/topics/api/what-are-application-programming-interfaces)
+- [rOpenSci - open tools for open science](https://ropensci.org/)
