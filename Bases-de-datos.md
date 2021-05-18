@@ -8,8 +8,7 @@
 * [Lens](https://app.dimensions.ai/)
 * [NAVER Academic](https://academic.naver.com/)
 * [PubMed](https://pubmed.ncbi.nlm.nih.gov/)
-* Scilit
-* Scinapse
+* [Scilit](https://www.scilit.net/)
 * scite
 * Semantic Scholar
 * Microsoft Academic
@@ -20,6 +19,10 @@
 * CrossRef Event Data
 * Lagotto
 * PlumX
+
+# Buscadores
+* [Google Scholar](https://scholar.google.es/)
+* [Scinapse](https://www.scinapse.io/)
 
 # Directorios
 * DOAJ
