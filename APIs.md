@@ -35,6 +35,7 @@ Existen diferentes tipos de arquitecturas, siendo una de las más populares la A
 * Altmetric.com - [rAltmetric](https://cran.r-project.org/web/packages/rAltmetric/)
 * arXiv - [aRxiv](https://cran.r-project.org/web/packages/aRxiv/)
 * Crossref - [rcrossref](https://cran.r-project.org/web/packages/rcrossref/)
+* Dimensions - [dimensionsR](https://cran.r-project.org/web/packages/dimensionsR/)
 * DOAJ - [jaod](https://cran.r-project.org/web/packages/jaod/)
 * ORCID - [rorcid](https://cran.r-project.org/web/packages/rorcid/)
 * Scopus -  [rscopus](https://cran.r-project.org/web/packages/rscopus/)
