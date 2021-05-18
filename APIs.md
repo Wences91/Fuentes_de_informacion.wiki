@@ -49,6 +49,7 @@ Existen diferentes tipos de arquitecturas, siendo una de las más populares la A
 * Dimensions - [dimensionsR](https://cran.r-project.org/web/packages/dimensionsR/)
 * DOAJ - [jaod](https://cran.r-project.org/web/packages/jaod/)
 * Figshare - [rfigshare](https://cran.r-project.org/web/packages/rfigshare/)
+* Google Scholar (_vía scraping_) - [scholar](https://cran.r-project.org/web/packages/scholar/)
 * ORCID - [rorcid](https://cran.r-project.org/web/packages/rorcid/)
 * Scopus -  [rscopus](https://cran.r-project.org/web/packages/rscopus/)
 * Unpaywall - [roadoi](https://cran.r-project.org/web/packages/roadoi/)
