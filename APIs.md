@@ -36,6 +36,7 @@ Existen diferentes tipos de arquitecturas, siendo una de las más populares la A
 * arXiv - [aRxiv](https://cran.r-project.org/web/packages/aRxiv/)
 * Crossref - [rcrossref](https://cran.r-project.org/web/packages/rcrossref/)
 * DOAJ - [jaod](https://cran.r-project.org/web/packages/jaod/)
+* ORCID - [rorcid](https://cran.r-project.org/web/packages/rorcid/)
 * Scopus -  [rscopus](https://cran.r-project.org/web/packages/rscopus/)
 * Unpaywall - [roadoi](https://cran.r-project.org/web/packages/roadoi/)
 * Web of Science - [wosr](https://cran.r-project.org/web/packages/wosr/)
