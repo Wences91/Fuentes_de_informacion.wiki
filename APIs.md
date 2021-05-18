@@ -28,6 +28,8 @@ Existen diferentes tipos de arquitecturas, siendo una de las más populares la A
 | Unpaywall  | [DOC](https://unpaywall.org/products/api), [Simple Query](https://unpaywall.org/products/simple-query-tool)   |
 | Web of Science API Expanded  | [DOC](https://developer.clarivate.com/apis/wos), [Swagger](https://api.clarivate.com/swagger-ui/?url=https%3A%2F%2Fdeveloper.clarivate.com%2Fapis%2Fwos%2Fswagger)   |
 | Web of Science API Lite  | [DOC](https://developer.clarivate.com/apis/woslite), [Swagger](https://api.clarivate.com/swagger-ui/?url=https%3A%2F%2Fdeveloper.clarivate.com%2Fapis%2Fwoslite%2Fswagger)   |
+| WorldCat Identities  | [DOC](https://platform.worldcat.org/api-explorer/apis/worldcatidentities)   |
+| WorldCat Search API  | [DOC](https://platform.worldcat.org/api-explorer/apis/wcapi)   |
 | Zenodo  | [DOC](https://developers.zenodo.org/#rest-api)   |
 
 # APIs complementarias
@@ -36,8 +38,6 @@ Existen diferentes tipos de arquitecturas, siendo una de las más populares la A
 * MediaWiki - [DOC](https://www.mediawiki.org/w/api.php)
 * Twitter - [DOC](https://developer.twitter.com/en/docs/twitter-api)
 * Wikipedia - [DOC](https://en.wikipedia.org/w/api.php)
-* WorldCat Identities - [DOC](https://platform.worldcat.org/api-explorer/apis/worldcatidentities)
-* WorldCat Search API - [DOC](https://platform.worldcat.org/api-explorer/apis/wcapi)
 
 # Paquetes
 ## R
