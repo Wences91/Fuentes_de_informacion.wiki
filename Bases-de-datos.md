@@ -5,7 +5,7 @@
 * [COCI](https://opencitations.net/querying)
 * [CORE](https://core.ac.uk/)
 * [Dimensions](https://app.dimensions.ai/)
-* [Lens](https://app.dimensions.ai/)
+* [Lens](https://www.lens.org/)
 * [Microsoft Academic](https://academic.microsoft.com/)
 * [NAVER Academic](https://academic.naver.com/)
 * [PubMed](https://pubmed.ncbi.nlm.nih.gov/)
