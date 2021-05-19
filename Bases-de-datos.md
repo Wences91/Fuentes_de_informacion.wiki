@@ -6,23 +6,21 @@
 * [CORE](https://core.ac.uk/)
 * [Dimensions](https://app.dimensions.ai/)
 * [Lens](https://app.dimensions.ai/)
+* [Microsoft Academic](https://academic.microsoft.com/)
 * [NAVER Academic](https://academic.naver.com/)
 * [PubMed](https://pubmed.ncbi.nlm.nih.gov/)
 * [Scilit](https://www.scilit.net/)
 * [scite](https://scite.ai/)
-* Semantic Scholar
-* Microsoft Academic
+* [Semantic Scholar](https://www.semanticscholar.org/)
 
 # Agregadores de datos _altmetrics_
-* Altmetric
-* Cobaltmetrics
-* CrossRef Event Data
-* Lagotto
-* PlumX
+* [Altmetric](https://www.altmetric.com/)
+* [Cobaltmetrics](https://cobaltmetrics.com/)
+* [PlumX](https://plu.mx/)
 
 # Buscadores
 * [Google Scholar](https://scholar.google.es/)
 * [Scinapse](https://www.scinapse.io/)
 
 # Directorios
-* DOAJ
+* [DOAJ](https://doaj.org/)
