@@ -6,6 +6,7 @@
 * [Academic Ranking of World Universities](http://www.shanghairanking.com/)
 * [Center for World University Rankings](https://cwur.org/)
 * [CWTS Leiden Ranking](https://www.leidenranking.com/)
+* [Guide2Research](https://www.guide2research.com/)
 * [SCImago Institutions Rankings](https://www.scimagoir.com/)
 * [World University Rankings](https://www.timeshighereducation.com/world-university-rankings)
 
