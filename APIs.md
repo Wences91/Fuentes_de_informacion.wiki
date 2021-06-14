@@ -42,19 +42,23 @@ Existen diferentes tipos de arquitecturas, siendo una de las más populares la A
 * Wikipedia - [DOC](https://en.wikipedia.org/w/api.php)
 
 # Paquetes
-## R
-* Altmetric.com - [rAltmetric](https://cran.r-project.org/web/packages/rAltmetric/)
-* arXiv - [aRxiv](https://cran.r-project.org/web/packages/aRxiv/)
-* CORE - [rcoreoa](https://cran.r-project.org/web/packages/rcoreoa/)
-* Crossref - [rcrossref](https://cran.r-project.org/web/packages/rcrossref/)
-* Dimensions - [dimensionsR](https://cran.r-project.org/web/packages/dimensionsR/)
-* DOAJ - [jaod](https://cran.r-project.org/web/packages/jaod/)
-* Figshare - [rfigshare](https://cran.r-project.org/web/packages/rfigshare/)
-* Google Scholar (_vía scraping_) - [scholar](https://cran.r-project.org/web/packages/scholar/)
-* ORCID - [rorcid](https://cran.r-project.org/web/packages/rorcid/)
-* Scopus -  [rscopus](https://cran.r-project.org/web/packages/rscopus/)
-* Unpaywall - [roadoi](https://cran.r-project.org/web/packages/roadoi/)
-* Web of Science - [wosr](https://cran.r-project.org/web/packages/wosr/)
+En su mayoría, estos paquetes son realizados por personas ajenas a dichos servicios, por lo que no cuentan con un fuerte soporte y mantenimiento.
+
+| API | R | Python |
+| ------------- | ------------- | ------------- |
+| Altmetric.com  | [rAltmetric](https://cran.r-project.org/web/packages/rAltmetric/)  | [pyaltmetric](https://pypi.org/project/pyaltmetric/)  |
+| arXiv  | [aRxiv](https://cran.r-project.org/web/packages/aRxiv/)  | [arxiv](https://pypi.org/project/arxiv/)  |
+| CORE  | [rcoreoa](https://cran.r-project.org/web/packages/rcoreoa/)  |   |
+| Crossref  | [rcrossref](https://cran.r-project.org/web/packages/rcrossref/)  | [crossrefapi](https://pypi.org/project/crossrefapi/)  |
+| Dimensions  | [dimensionsR](https://cran.r-project.org/web/packages/dimensionsR/)  | [dimcli](https://pypi.org/project/dimcli/)  |
+| DOAJ  | [jaod](https://cran.r-project.org/web/packages/jaod/)  |   |
+| Figshare  | [rfigshare](https://cran.r-project.org/web/packages/rfigshare/)  |   |
+| Google Scholar (_vía scraping_)  | [scholar](https://cran.r-project.org/web/packages/scholar/)  | [scholarly](https://pypi.org/project/scholarly/)  |
+| ORCID  | [rorcid](https://cran.r-project.org/web/packages/rorcid/)  | [orcid](https://pypi.org/project/orcid/)  |
+| Scopus  | [rscopus](https://cran.r-project.org/web/packages/rscopus/)  | [pybliometrics](https://pypi.org/project/pybliometrics/), [pyscopus](https://pypi.org/project/pyscopus/)  |
+| Unpaywall  | [roadoi](https://cran.r-project.org/web/packages/roadoi/)  | [unpywall](https://pypi.org/project/unpywall/)  |
+| Web of Science  | [wosr](https://cran.r-project.org/web/packages/wosr/)  | [wos](https://pypi.org/project/wos/)  |
+
 
 # Software
 Existen algunas herramientas que ofrecen opciones para acceder a datos de estas APIs:
