@@ -40,6 +40,7 @@ Existen diferentes tipos de arquitecturas, siendo una de las más populares la A
 * MediaWiki - [DOC](https://www.mediawiki.org/w/api.php)
 * Twitter - [DOC](https://developer.twitter.com/en/docs/twitter-api)
 * Wikipedia - [DOC](https://en.wikipedia.org/w/api.php)
+* APIs gratuitas - [public-apis](https://github.com/public-apis/public-apis)
 
 # Paquetes
 En su mayoría, estos paquetes son realizados por personas ajenas a dichos servicios, por lo que no cuentan con un fuerte soporte y mantenimiento.
