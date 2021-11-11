@@ -38,6 +38,7 @@ Existen diferentes tipos de arquitecturas, siendo una de las más populares la A
 * Internet Archive - [DOC](https://archive.org/services/docs/api/)
 * Gender API - [DOC](https://gender-api.com/en/api-docs/v2)
 * MediaWiki - [DOC](https://www.mediawiki.org/w/api.php)
+* NLP API - [DOC](https://english.api.rakuten.net/Recognant/api/natural-language-processing-understanding-personality-analysis-tone-intent/endpoints)
 * Twitter - [DOC](https://developer.twitter.com/en/docs/twitter-api)
 * Wikipedia - [DOC](https://en.wikipedia.org/w/api.php)
 * APIs gratuitas - [public-apis](https://github.com/public-apis/public-apis)
