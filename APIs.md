@@ -45,12 +45,12 @@ Existen diferentes tipos de arquitecturas, siendo una de las más populares la A
 | Unpaywall  | Base de datos/agregador bibliográfico | Público | [DOC](https://unpaywall.org/products/api), [Simple Query](https://unpaywall.org/products/simple-query-tool)   |
 | Web of Science API Expanded | Base de datos/agregador bibliográfico | Privado | [DOC](https://developer.clarivate.com/apis/wos), [Swagger](https://developer.clarivate.com/apis/wos/swagger)   |
 | Web of Science API Lite | Base de datos/agregador bibliográfico | Privado | [DOC](https://developer.clarivate.com/apis/woslite), [Swagger](https://developer.clarivate.com/apis/woslite/swagger)   |
-| Web of Science Journals API | Fuente complementaria | Privado | [DOC](https://developer.clarivate.com/apis/wos-journal), [Swagger](https://developer.clarivate.com/apis/wos-journal/swagger)  |
+| Web of Science Journals API | Índice | Privado | [DOC](https://developer.clarivate.com/apis/wos-journal), [Swagger](https://developer.clarivate.com/apis/wos-journal/swagger)  |
 | WorldCat Identities | Índice | Privado | [DOC](https://www.oclc.org/developer/api/oclc-apis/worldcat-identities/identity-resource.en.html)   |
 | WorldCat Search API | Base de datos/agregador bibliográfico | Privado | [DOC](https://developer.api.oclc.org/wcv2)   |
 | Zenodo | Repositorio | Público | [DOC](https://developers.zenodo.org/#rest-api)   |
 
-# APIs adicionales
+# APIs complementarias
 * BibSonomy - [DOC](https://bitbucket.org/bibsonomy/bibsonomy/wiki/documentation/api/REST%20API)
 * Internet Archive - [DOC](https://archive.org/services/docs/api/)
 * Gender API - [DOC](https://gender-api.com/en/api-docs/v2)
