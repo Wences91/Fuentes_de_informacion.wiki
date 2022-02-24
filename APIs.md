@@ -17,6 +17,7 @@ Existen diferentes tipos de arquitecturas, siendo una de las más populares la A
 | Crossref | Base de datos/agregador bibliográfico | Público  | [DOC](https://www.crossref.org/documentation/retrieve-metadata/rest-api/), [Swagger](https://api.crossref.org/swagger-ui/index.html), [Simple Query](https://apps.crossref.org/SimpleTextQuery)  |
 | Crossref Event Data | Agregador altmétrico | Público | [DOC](https://www.eventdata.crossref.org/guide/service/event-data-service/)  |
 | DataCite | Base de datos/agregador bibliográfico | Público  | [DOC](https://support.datacite.org/docs/api) |
+| Dialnet CRIS | Base de datos/agregador bibliográfico | Privado | [Swagger](https://dialnet.unirioja.es/ws/dialnetcris-sandbox/v2/swagger-ui.html) |
 | Dimensions Metrics | Índice | Público | [DOC](https://dimensions.figshare.com/articles/journal_contribution/Dimensions_Metrics_API_Documentation/5783694)  |
 | Dimensions Search Language | Base de datos/agregador bibliográfico | Privado | [DOC](https://docs.dimensions.ai/dsl/)  |
 | DOAJ | Base de datos/agregador bibliográfico | Público | [DOC](https://doaj.org/api/v2/docs)  |
