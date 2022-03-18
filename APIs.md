@@ -49,6 +49,7 @@ Existen diferentes tipos de arquitecturas, siendo una de las más populares la A
 | Web of Science API Expanded | Base de datos/agregador bibliográfico | Privado | [DOC](https://developer.clarivate.com/apis/wos), [Swagger](https://developer.clarivate.com/apis/wos/swagger)   |
 | Web of Science API Lite | Base de datos/agregador bibliográfico | Privado | [DOC](https://developer.clarivate.com/apis/woslite), [Swagger](https://developer.clarivate.com/apis/woslite/swagger)   |
 | Web of Science Journals API | Índice | Privado | [DOC](https://developer.clarivate.com/apis/wos-journal), [Swagger](https://developer.clarivate.com/apis/wos-journal/swagger)  |
+| Wikidata (OpenCitations) | Base de datos/agregador bibliográfico | Público | [DOC](https://opencitations.net/index/wikidata/api/v1) |
 | WorldCat Identities | Índice | Privado | [DOC](https://www.oclc.org/developer/api/oclc-apis/worldcat-identities/identity-resource.en.html)   |
 | WorldCat Search API | Base de datos/agregador bibliográfico | Privado | [DOC](https://developer.api.oclc.org/wcv2)   |
 | Zenodo | Repositorio | Público | [DOC](https://developers.zenodo.org/#rest-api)   |
@@ -66,7 +67,6 @@ Existen diferentes tipos de arquitecturas, siendo una de las más populares la A
 * Stack Exchange -[DOC](https://api.stackexchange.com/docs)
 * Twitter - [DOC](https://developer.twitter.com/en/docs/twitter-api)
 * Wikipedia - [DOC](https://en.wikipedia.org/w/api.php)
-* Wikidata (OpenCitations) - [DOC](https://opencitations.net/index/wikidata/api/v1)
 * Zotero - [DOC](https://www.zotero.org/support/dev/web_api/v3/start)
 * APIs gratuitas - [public-apis](https://github.com/public-apis/public-apis)
 
