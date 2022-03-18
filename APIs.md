@@ -66,6 +66,7 @@ Existen diferentes tipos de arquitecturas, siendo una de las más populares la A
 * Stack Exchange -[DOC](https://api.stackexchange.com/docs)
 * Twitter - [DOC](https://developer.twitter.com/en/docs/twitter-api)
 * Wikipedia - [DOC](https://en.wikipedia.org/w/api.php)
+* Wikidata (OpenCitations) - [DOC](https://opencitations.net/index/wikidata/api/v1)
 * Zotero - [DOC](https://www.zotero.org/support/dev/web_api/v3/start)
 * APIs gratuitas - [public-apis](https://github.com/public-apis/public-apis)
 
