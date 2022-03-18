@@ -12,6 +12,7 @@ Existen diferentes tipos de arquitecturas, siendo una de las más populares la A
 | AMiner  | Base de datos/agregador bibliográfico | Público | [DOC](http://doc.aminer.org/en/latest/index.html)
 | arXiv  | Repositorio | Público | [DOC](https://arxiv.org/help/api/user-manual)  |
 | BASE | Base de datos/agregador bibliográfico | Público | [DOC](https://www.base-search.net/about/download/base_interface.pdf)  |
+| CIRC | Índice | Privado | [DOC](https://clasificacioncirc.es/servicios) |
 | COCI | Índice | Público  | [DOC](http://opencitations.net/index/coci/api/v1) |
 | CORE | Base de datos/agregador bibliográfico | Público | [DOC](https://core.ac.uk/documentation/api), [Swagger](https://core.ac.uk/searchAssets/docs/) |
 | Crossref | Base de datos/agregador bibliográfico | Público  | [DOC](https://www.crossref.org/documentation/retrieve-metadata/rest-api/), [Swagger](https://api.crossref.org/swagger-ui/index.html), [Simple Query](https://apps.crossref.org/SimpleTextQuery)  |
