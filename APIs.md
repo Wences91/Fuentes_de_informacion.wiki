@@ -13,7 +13,7 @@ Existen diferentes tipos de arquitecturas, siendo una de las más populares la A
 | arXiv  | Repositorio | Público | [DOC](https://arxiv.org/help/api/user-manual)  |
 | BASE | Base de datos/agregador bibliográfico | Público | [DOC](https://www.base-search.net/about/download/base_interface.pdf)  |
 | CIRC | Índice | Privado | [DOC](https://clasificacioncirc.es/servicios) |
-| COCI | Índice | Público  | [DOC](http://opencitations.net/index/coci/api/v1) |
+| COCI | Índice | Público  | [DOC](https://opencitations.net/index/coci/api/v1) |
 | CORE | Base de datos/agregador bibliográfico | Público | [DOC](https://core.ac.uk/documentation/api), [Swagger](https://core.ac.uk/searchAssets/docs/) |
 | Crossref | Base de datos/agregador bibliográfico | Público  | [DOC](https://www.crossref.org/documentation/retrieve-metadata/rest-api/), [Swagger](https://api.crossref.org/swagger-ui/index.html), [Simple Query](https://apps.crossref.org/SimpleTextQuery)  |
 | Crossref Event Data | Agregador altmétrico | Público | [DOC](https://www.eventdata.crossref.org/guide/service/event-data-service/)  |
@@ -28,6 +28,7 @@ Existen diferentes tipos de arquitecturas, siendo una de las más populares la A
 | Figshare | Repositorio | Público | [DOC](https://docs.figshare.com/)  |
 | InCites  | Base de datos/agregador bibliográfico | Privado | [DOC](https://developer.clarivate.com/apis/incites), [Swagger](https://api.clarivate.com/swagger-ui/?url=https%3A%2F%2Fdeveloper.clarivate.com%2Fapis%2Fincites%2Fswagger)  |
 | Lens Scholarly API | Base de datos/agregador bibliográfico | Público | [DOC](https://docs.api.lens.org/)  |
+| OCC | Índice | Público  | [DOC](https://opencitations.net/api/v1) |
 | Open Access Button | Base de datos/agregador bibliográfico | Público | [DOC](https://openaccessbutton.org/api) |
 | OpenAIRE | Base de datos/agregador bibliográfico | Público | [DOC](https://graph.openaire.eu/develop/) |
 | OpenAlex | Base de datos/agregador bibliográfico | Público | [DOC](https://docs.openalex.org/api) |
