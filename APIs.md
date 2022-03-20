@@ -88,6 +88,7 @@ En su mayoría, estos paquetes son realizados por personas ajenas a dichos servi
 | Scopus  | [rscopus](https://cran.r-project.org/web/packages/rscopus/)  | [pybliometrics](https://pypi.org/project/pybliometrics/), [pyscopus](https://pypi.org/project/pyscopus/)  |
 | Unpaywall  | [roadoi](https://cran.r-project.org/web/packages/roadoi/)  | [unpywall](https://pypi.org/project/unpywall/)  |
 | Web of Science  | [wosr](https://cran.r-project.org/web/packages/wosr/)  | [wos](https://pypi.org/project/wos/)  |
+| Wikidata | [WikidataR](https://cran.r-project.org/web/packages/WikidataR/) | |
 
 
 # Software
