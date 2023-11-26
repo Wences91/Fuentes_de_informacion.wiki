@@ -36,6 +36,7 @@ Existen diferentes tipos de arquitecturas, siendo una de las más populares la A
 | ORCID Member API | Índice | Privado | [DOC](https://info.orcid.org/documentation/features/member-api/), [Sandbox](https://api.sandbox.orcid.org/v2.0/)  |
 | ORCID Public API | Índice | Público | [DOC](https://info.orcid.org/documentation/features/public-api/) |
 | Paperbuzz | Base de datos/agregador bibliográfico | Público | [DOC](https://paperbuzz.org/api) |
+| PLOS API | Editorial | Público | [DOC](https://api.plos.org/) |
 | PlumX Metrics | Agregador altmétrico | Privado | [DOC](https://dev.elsevier.com/documentation/PlumXMetricsAPI.wadl)  |
 | PubMed | Base de datos/agregador bibliográfico | Público | [DOC](https://www.ncbi.nlm.nih.gov/pmc/tools/developers/) |
 | ROR | Índice | Público | [DOC](https://ror.readme.io/docs/rest-api) |
