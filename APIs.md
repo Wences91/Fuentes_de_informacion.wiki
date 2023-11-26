@@ -12,6 +12,7 @@ Existen diferentes tipos de arquitecturas, siendo una de las más populares la A
 | AMiner  | Base de datos/agregador bibliográfico | Público | [DOC](http://doc.aminer.org/en/latest/index.html)
 | arXiv  | Repositorio | Público | [DOC](https://arxiv.org/help/api/user-manual)  |
 | BASE | Base de datos/agregador bibliográfico | Público | [DOC](https://www.base-search.net/about/download/base_interface.pdf)  |
+| biorXiv  | Repositorio | Público | [DOC](https://api.biorxiv.org/)  |
 | CIRC | Índice | Privado | [DOC](https://clasificacioncirc.es/servicios) |
 | COCI | Índice | Público  | [DOC](https://opencitations.net/index/coci/api/v1) |
 | CORE | Base de datos/agregador bibliográfico | Público | [DOC](https://core.ac.uk/documentation/api), [Swagger](https://core.ac.uk/searchAssets/docs/) |
@@ -58,6 +59,7 @@ Existen diferentes tipos de arquitecturas, siendo una de las más populares la A
 * BibSonomy - [DOC](https://bitbucket.org/bibsonomy/bibsonomy/wiki/documentation/api/REST%20API)
 * ChatGPT - [DOC](https://platform.openai.com/docs/introduction)
 * Gender API - [DOC](https://gender-api.com/en/api-docs/v2)
+* Genderize.io - [DOC](https://genderize.io/)
 * GitHub - [DOC](https://docs.github.com/en/rest)
 * Internet Archive - [DOC](https://archive.org/services/docs/api/)
 * MediaWiki - [DOC](https://www.mediawiki.org/w/api.php)
@@ -97,6 +99,9 @@ En su mayoría, estos paquetes son realizados por personas ajenas a dichos servi
 
 # Software
 Existen algunas herramientas que ofrecen opciones para acceder a datos de estas APIs:
+* [Bibliometrix](https://www.bibliometrix.org/)
+* [CiteSpace](http://cluster.cis.drexel.edu/~cchen/citespace/)
+* [Publish or Perish](https://harzing.com/resources/publish-or-perish)
 * [VOSviewer](https://www.vosviewer.com/)
 
 # Más información
