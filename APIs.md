@@ -46,6 +46,7 @@ Existen diferentes tipos de arquitecturas, siendo una de las más populares la A
 | Scopus  | Base de datos/agregador bibliográfico | Privado | [DOC](https://dev.elsevier.com/api_docs.html), [Swagger](https://dev.elsevier.com/scopus.html)  |
 | Semantic Scholar | Base de datos/agregador bibliográfico | Público | [DOC](https://api.semanticscholar.org/)  |
 | Sherpa Romeo | Índice | Público | [DOC](https://v2.sherpa.ac.uk/api/), [Swagger](https://app.swaggerhub.com/apis/gobfrey/v2.sherpa-api/) |
+| Springer Nature API | Editorial | Privado | [DOC](https://dev.springernature.com/) |
 | Ulrichsweb | Índice | Privado | [DOC](https://knowledge.exlibrisgroup.com/Ulrich's/Product_Documentation/Configuring/Ulrichsweb_API) |
 | Unpaywall  | Base de datos/agregador bibliográfico | Público | [DOC](https://unpaywall.org/products/api), [Simple Query](https://unpaywall.org/products/simple-query-tool)   |
 | Web of Science API Expanded | Base de datos/agregador bibliográfico | Privado | [DOC](https://developer.clarivate.com/apis/wos), [Swagger](https://developer.clarivate.com/apis/wos/swagger)   |
