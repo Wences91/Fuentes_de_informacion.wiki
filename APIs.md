@@ -56,16 +56,18 @@ Existen diferentes tipos de arquitecturas, siendo una de las más populares la A
 
 # APIs complementarias
 * BibSonomy - [DOC](https://bitbucket.org/bibsonomy/bibsonomy/wiki/documentation/api/REST%20API)
-* Internet Archive - [DOC](https://archive.org/services/docs/api/)
+* ChatGPT - [DOC](https://platform.openai.com/docs/introduction)
 * Gender API - [DOC](https://gender-api.com/en/api-docs/v2)
 * GitHub - [DOC](https://docs.github.com/en/rest)
+* Internet Archive - [DOC](https://archive.org/services/docs/api/)
 * MediaWiki - [DOC](https://www.mediawiki.org/w/api.php)
 * Mendeley - [DOC](https://api.mendeley.com/apidocs/docs)
 * NLP API - [DOC](https://english.api.rakuten.net/Recognant/api/natural-language-processing-understanding-personality-analysis-tone-intent/endpoints)
 * protocols.io - [DOC](https://apidoc.protocols.io/)
 * Publons - [DOC](https://publons.com/api/v2/)
 * Stack Exchange -[DOC](https://api.stackexchange.com/docs)
-* Twitter - [DOC](https://developer.twitter.com/en/docs/twitter-api)
+* X (Twitter) - [DOC](https://developer.twitter.com/en/docs/twitter-api)
+* Wikidata - [DOC](https://www.wikidata.org/wiki/Wikidata:REST_API)
 * Wikipedia - [DOC](https://en.wikipedia.org/w/api.php)
 * Zotero - [DOC](https://www.zotero.org/support/dev/web_api/v3/start)
 * APIs gratuitas - [public-apis](https://github.com/public-apis/public-apis)
@@ -83,7 +85,9 @@ En su mayoría, estos paquetes son realizados por personas ajenas a dichos servi
 | DOAJ  | [jaod](https://cran.r-project.org/web/packages/jaod/)  |   |
 | Figshare  | [rfigshare](https://cran.r-project.org/web/packages/rfigshare/)  |   |
 | Google Scholar (_vía scraping_)  | [scholar](https://cran.r-project.org/web/packages/scholar/)  | [scholarly](https://pypi.org/project/scholarly/)  |
+| OpenAlex | [openalexR](https://cran.r-project.org/web/packages/openalexR/) | [PyAlex](https://pypi.org/project/pyalex/) |
 | ORCID  | [rorcid](https://cran.r-project.org/web/packages/rorcid/)  | [orcid](https://pypi.org/project/orcid/)  |
+| PubMed | [pubmedR](https://cran.r-project.org/web/packages/pubmedR/) | [PyMed](https://pypi.org/project/pymed/) |
 | Sherpa Romeo | [rromeo](https://cloud.r-project.org/web/packages/rromeo/index.html) | |
 | Scopus  | [rscopus](https://cran.r-project.org/web/packages/rscopus/)  | [pybliometrics](https://pypi.org/project/pybliometrics/), [pyscopus](https://pypi.org/project/pyscopus/)  |
 | Unpaywall  | [roadoi](https://cran.r-project.org/web/packages/roadoi/)  | [unpywall](https://pypi.org/project/unpywall/)  |
