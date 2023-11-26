@@ -27,6 +27,8 @@ Existen diferentes tipos de arquitecturas, siendo una de las más populares la A
 | Europe PMC | Base de datos/agregador bibliográfico | Público | [DOC](https://europepmc.org/developers) |
 | Fatcat | Base de datos/agregador bibliográfico | Público | [DOC](https://guide.fatcat.wiki/http_api.html) |
 | Figshare | Repositorio | Público | [DOC](https://docs.figshare.com/)  |
+| IEEE Metadata Search API | Editorial | Privado | [DOC](https://developer.ieee.org/docs) |
+| IEEE Open Access API | Editorial | Privado | [DOC](https://developer.ieee.org/docs) |
 | InCites  | Base de datos/agregador bibliográfico | Privado | [DOC](https://developer.clarivate.com/apis/incites), [Swagger](https://api.clarivate.com/swagger-ui/?url=https%3A%2F%2Fdeveloper.clarivate.com%2Fapis%2Fincites%2Fswagger)  |
 | Lens Scholarly API | Base de datos/agregador bibliográfico | Público | [DOC](https://docs.api.lens.org/)  |
 | OCC | Índice | Público  | [DOC](https://opencitations.net/api/v1) |
