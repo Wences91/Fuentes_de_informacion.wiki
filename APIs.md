@@ -1,5 +1,9 @@
 # Introducción
-Una API (Application Programming Interfaces) es un conjunto de protocolos, subrutinas y herramientas que posibilitan el intercambio de datos. Facilita la comunicación con un producto o servicio, en nuestro caso bases de datos de carácter o interés bibliométrico. Gracias a ello el proceso de recuperación se vuelve más flexible y agiliza, pues se puede solicitar los metadatos que realmente necesitamos y automatizar el proceso.
+Una API (Application Programming Interfaces) es un conjunto de protocolos, subrutinas y herramientas que posibilitan el intercambio de datos. Facilita la comunicación con un producto o servicio, en nuestro caso bases de datos de carácter o interés bibliométrico. Gracias a ello el proceso de recuperación se vuelve más flexible y agiliza, pues se puede solicitar los metadatos que realmente necesitamos y automatizar el proceso. En este sentido, identificadores como el DOI o ORCID se vuelven clave para realizar esa conexión entre fuetes.
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/Wences91/Fuentes_de_informacion/main/Im%C3%A1genes/Conexiones_identificadores.png" alt="drawing" width="75%"/>
+</p>
 
 Existen diferentes tipos de arquitecturas, siendo una de las más populares la API REST(representationalstatetransfer). Esta se basa en el protcolo HTTP. De igual manera, algunas de ellas ofrecen una pequeña interfaz con la que realizar dicha petición de manera muy sencilla, comúnmente conocida como _simple query_ e, incluso, a veces ofrecen una API Sandbox, un pequeño entorno de prueba para comprobar el funcionamiento de la API. Debido a las diferencias entre API y los problemas para tratar con documentación diversas, existe un framework común para documentar las APIs REST que se denomina swagger.
 
