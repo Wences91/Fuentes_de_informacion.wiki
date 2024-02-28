@@ -26,7 +26,8 @@ Existen diferentes tipos de arquitecturas, siendo una de las más populares la A
 | Dialnet CRIS | Base de datos/agregador bibliográfico | Privado | [Swagger](https://dialnet.unirioja.es/ws/dialnetcris-sandbox/v2/swagger-ui.html) |
 | Dimensions Metrics | Índice | Público | [DOC](https://dimensions.figshare.com/articles/journal_contribution/Dimensions_Metrics_API_Documentation/5783694)  |
 | Dimensions Search Language | Base de datos/agregador bibliográfico | Privado | [DOC](https://docs.dimensions.ai/dsl/)  |
-| DOAJ | Base de datos/agregador bibliográfico | Público | [DOC](https://doaj.org/api/v2/docs)  |
+| DOAJ | Índice | Público | [DOC](https://doaj.org/api/v2/docs)  |
+| DOAB | Índice | Público | [DOC](https://doabooks.org/en/article/api-search-doab)  |
 | Dissemin | Base de datos/agregador bibliográfico | Público | [DOC](https://dissemin.readthedocs.io/en/latest/api.html)  |
 | Europe PMC | Base de datos/agregador bibliográfico | Público | [DOC](https://europepmc.org/developers) |
 | Fatcat | Base de datos/agregador bibliográfico | Público | [DOC](https://guide.fatcat.wiki/http_api.html) |
@@ -46,6 +47,7 @@ Existen diferentes tipos de arquitecturas, siendo una de las más populares la A
 | PlumX Metrics | Agregador altmétrico | Privado | [DOC](https://dev.elsevier.com/documentation/PlumXMetricsAPI.wadl)  |
 | PubMed | Base de datos/agregador bibliográfico | Público | [DOC](https://www.ncbi.nlm.nih.gov/pmc/tools/developers/) |
 | ROR | Índice | Público | [DOC](https://ror.readme.io/docs/rest-api) |
+| SciELO | Base de datos/agregador bibliográfico | Público | [DOC](https://scielo.readthedocs.io/)  |
 | ScienceDirect | Base de datos/agregador bibliográfico | Privado | [DOC](https://dev.elsevier.com/api_docs.html), [Swagger](https://dev.elsevier.com/sciencedirect.html)  |
 | scite | Base de datos/agregador bibliográfico | Privado | [DOC](https://scite.ai/apiterms)  |
 | SciVal  | Base de datos/agregador bibliográfico | Privado | [DOC](https://dev.elsevier.com/api_docs.html), [Swagger](https://dev.elsevier.com/scival.html)  |
@@ -108,6 +110,7 @@ En su mayoría, estos paquetes son realizados por personas ajenas a dichos servi
 # Software
 Existen algunas herramientas que ofrecen opciones para acceder a datos de estas APIs:
 * [Bibliometrix](https://www.bibliometrix.org/)
+* [CompleMetrix](https://complemetrix.net/)
 * [CiteSpace](http://cluster.cis.drexel.edu/~cchen/citespace/)
 * [Publish or Perish](https://harzing.com/resources/publish-or-perish)
 * [VOSviewer](https://www.vosviewer.com/)
