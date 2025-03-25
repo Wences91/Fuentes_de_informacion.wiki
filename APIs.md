@@ -38,6 +38,7 @@ Existen diferentes tipos de arquitecturas, siendo una de las más populares la A
 | Lens Scholarly API | Base de datos/agregador bibliográfico | Público | [DOC](https://docs.api.lens.org/)  |
 | OCC | Índice | Público  | [DOC](https://opencitations.net/api/v1) |
 | Open Access Button | Base de datos/agregador bibliográfico | Público | [DOC](https://openaccessbutton.org/api) |
+| open policy finder | Índice | Privado| [DOC](https://openpolicyfinder.jisc.ac.uk/help/developers/use-our-api) |
 | OpenAIRE | Base de datos/agregador bibliográfico | Público | [DOC](https://graph.openaire.eu/develop/) |
 | OpenAlex | Base de datos/agregador bibliográfico | Público | [DOC](https://docs.openalex.org/api) |
 | ORCID Member API | Índice | Privado | [DOC](https://info.orcid.org/documentation/features/member-api/), [Sandbox](https://api.sandbox.orcid.org/v2.0/)  |
@@ -53,7 +54,6 @@ Existen diferentes tipos de arquitecturas, siendo una de las más populares la A
 | SciVal  | Base de datos/agregador bibliográfico | Privado | [DOC](https://dev.elsevier.com/api_docs.html), [Swagger](https://dev.elsevier.com/scival.html)  |
 | Scopus  | Base de datos/agregador bibliográfico | Privado | [DOC](https://dev.elsevier.com/api_docs.html), [Swagger](https://dev.elsevier.com/scopus.html)  |
 | Semantic Scholar | Base de datos/agregador bibliográfico | Público | [DOC](https://api.semanticscholar.org/)  |
-| Sherpa Romeo | Índice | Público | [DOC](https://v2.sherpa.ac.uk/api/), [Swagger](https://app.swaggerhub.com/apis/gobfrey/v2.sherpa-api/) |
 | Springer Nature API | Editorial | Privado | [DOC](https://dev.springernature.com/) |
 | Ulrichsweb | Índice | Privado | [DOC](https://knowledge.exlibrisgroup.com/Ulrich's/Product_Documentation/Configuring/Ulrichsweb_API) |
 | Unpaywall  | Base de datos/agregador bibliográfico | Público | [DOC](https://unpaywall.org/products/api), [Simple Query](https://unpaywall.org/products/simple-query-tool)   |
