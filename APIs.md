@@ -67,6 +67,7 @@ Existen diferentes tipos de arquitecturas, siendo una de las más populares la A
 
 # APIs complementarias
 * BibSonomy - [DOC](https://bitbucket.org/bibsonomy/bibsonomy/wiki/documentation/api/REST%20API)
+* Bluesky - [DOC](https://docs.bsky.app/)
 * ChatGPT - [DOC](https://platform.openai.com/docs/introduction)
 * Gender API - [DOC](https://gender-api.com/en/api-docs/v2)
 * Genderize.io - [DOC](https://genderize.io/)
