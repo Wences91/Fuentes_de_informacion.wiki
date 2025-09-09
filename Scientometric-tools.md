@@ -32,3 +32,16 @@ For data retreival processing, please check the [API list](https://github.com/We
 | TechMiner | Python | General-purpose analysis | [DOC](https://github.com/jdvelasq/techminer) |
 | scholarly | Python | Data retrieval & processing | [DOC](https://github.com/scholarly-python-package/scholarly) |
 | tethne | Python | Mapping & visualisation | [DOC](https://github.com/diging/tethne) |
+
+---
+
+## Complementary
+
+| Tool | Type | Link |
+|---|---|---|
+| UCINET | General-purpose analysis | [URL](https://sites.google.com/site/ucinetsoftware/) |
+| OpenRefine | Data retrieval & processing | [URL](https://openrefine.org) |
+| Cytoscape | Mapping & visualisation | [URL](https://cytoscape.org) |
+| Graphviz | Mapping & visualisation | [URL](https://graphviz.org) |
+| Gephi | Mapping & visualisation | [URL](https://gephi.org) |
+| Pajek | Mapping & visualisation | [URL](http://mrvar.fdv.uni-lj.si/pajek/) |
